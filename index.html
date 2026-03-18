@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wish · 高级定制版</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+SC:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 动态背景层 -->
+    <div class="background-container">
+        <div id="particles-js"></div>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <!-- 浮动装饰物 -->
+    <div class="floating-elements">
+        <div class="element e1">✨</div>
+        <div class="element e2">🎂</div>
+        <div class="element e3">🎁</div>
+        <div class="element e4">🎈</div>
+    </div>
+
+    <main class="viewport">
+        <!-- 头部欢迎区 -->
+        <header class="hero-section">
+            <div class="label-reveal">
+                <span class="mini-label">EXCLUSIVE FOR YOU</span>
+            </div>
+            <h1 class="main-title">
+                <span class="line-1">Happy</span>
+                <span class="line-2 italic">Birthday</span>
+            </h1>
+            <p class="subtitle">愿你新的一岁，眼里有光，心中有爱，口袋有钱，脚下有路。</p>
+            
+            <div class="cta-group">
+                <button class="primary-btn" onclick="toggleSurprise()">点亮惊喜</button>
+                <button class="secondary-btn" onclick="showModal()">查看祝福</button>
+            </div>
+        </header>
+
+        <!-- 核心内容卡片 -->
+        <section class="content-grid">
+            <div class="glass-card feature">
+                <div class="icon">🏆</div>
+                <h3>今日主角</h3>
+                <p>愿你像星星一样，在属于自己的天空里闪闪发光。</p>
+            </div>
+            <div class="glass-card feature">
+                <div class="icon">🕯️</div>
+                <h3>新岁心愿</h3>
+                <p>所有美好不期而遇，所有梦想如期而至。</p>
+            </div>
+            <div class="glass-card feature">
+                <div class="icon">💌</div>
+                <h3>一纸情书</h3>
+                <p>万物可爱，人间值得，愿你被这个世界温柔以待。</p>
+            </div>
+        </section>
+
+        <!-- 祝福跑马灯 -->
+        <section class="message-scroller">
+            <div class="scroll-wrapper">
+                <span>事业顺心 • 身体健康 • 暴富暴美 • 快乐无边 • 好运连连 • 梦想成真 • </span>
+                <span>事业顺心 • 身体健康 • 暴富暴美 • 快乐无边 • 好运连连 • 梦想成真 • </span>
+            </div>
+        </section>
+    </main>
+
+    <!-- 模态框 -->
+    <div id="wishModal" class="modal-overlay">
+        <div class="modal-body glass">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div class="modal-content">
+                <span class="quote-mark">“</span>
+                <p class="typed-text">
+                    岁岁年年，万喜万般宜。<br>
+                    愿你新的一岁，能够拥有不被定义的自由，<br>
+                    和面对未知的底气。
+                </p>
+                <div class="signature">— 来自全体同事的祝福</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 脚本引用 -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
